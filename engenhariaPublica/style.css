@@ -1,0 +1,148 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: #f1f5f9;
+    line-height: 1.6;
+    padding: 30px 15px;
+}
+
+/* Container principal */
+.container {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* Alerta principal */
+.alerta {
+    background: #3b1720;
+    border: 2px solid #ef4444;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.icone {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.alerta h1 {
+    color: #f87171;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.alerta p {
+    color: #fecaca;
+    font-size: 16px;
+}
+
+/* Seções de conteúdo */
+.secao {
+    background: #1e293b;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.secao h2 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.secao p {
+    margin-bottom: 12px;
+    color: #cbd5e1;
+}
+
+/* Textos destacados */
+.destaque {
+    color: #facc15;
+    font-weight: bold;
+}
+
+/* Orientações de segurança */
+.orientacao {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 15px;
+    align-items: flex-start;
+}
+
+.orientacao p {
+    color: #cbd5e1;
+    margin-bottom: 0;
+}
+
+.orientacao strong {
+    color: #f8fafc;
+}
+
+/* Numeração das orientações */
+.numero {
+    background: #0369a1;
+    color: white;
+    min-width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+/* Encerramento */
+.encerramento {
+    text-align: center;
+}
+
+.encerramento .destaque {
+    margin-top: 15px;
+}
+
+/* Rodapé */
+.rodape {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 13px;
+    padding: 20px;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    .alerta {
+        padding: 20px;
+    }
+
+    .alerta h1 {
+        font-size: 21px;
+    }
+
+    .secao {
+        padding: 20px;
+    }
+
+    .secao h2 {
+        font-size: 19px;
+    }
+
+    .orientacao {
+        gap: 10px;
+    }
+}
+
