@@ -1,145 +1,91 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projeto educativo com orientações para reconhecer e evitar golpes de engenharia social.">
+    <meta name="theme-color" content="#101827">
     <title>Alerta de Segurança Digital</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
     <main class="container">
-
-        <section class="alerta">
-            <div class="icone">⚠️</div>
-
-            <h1>
-                Atenção! Você acabou de clicar em um link que poderia ser malicioso!
-            </h1>
-
+        <header class="alerta" aria-labelledby="titulo-principal">
+            <span class="icone" aria-hidden="true">⚠️</span>
+            <p class="etiqueta">Demonstração educativa</p>
+            <h1 id="titulo-principal">Atenção aos links suspeitos!</h1>
             <p>
-                Não se preocupe! Esta página tem caráter educativo.
-                O objetivo é conscientizar você sobre os riscos de links
-                suspeitos e a importância da segurança digital.
+                Esta página é uma simulação educativa. Ela não verifica links,
+                não coleta informações e não indica que seu dispositivo foi
+                comprometido. Seu objetivo é conscientizar sobre segurança digital.
+            </p>
+        </header>
+
+        <section class="secao" aria-labelledby="titulo-engenharia">
+            <h2 id="titulo-engenharia"><span aria-hidden="true">🔎</span> O que é engenharia social?</h2>
+            <p>
+                A <strong class="destaque">engenharia social</strong> é o uso de
+                manipulação psicológica para levar alguém a compartilhar informações,
+                realizar ações ou tomar decisões que podem comprometer sua segurança.
+            </p>
+            <p>
+                Golpistas podem recorrer a mensagens falsas, ofertas tentadoras,
+                ameaças, senso de urgência ou à falsa identidade de empresas e pessoas
+                conhecidas.
+            </p>
+            <p>
+                Entre os possíveis riscos estão o acesso indevido a contas, a exposição
+                de dados pessoais e prejuízos financeiros.
             </p>
         </section>
 
-        <section class="secao">
-            <h2>🔎 O que é Engenharia Social?</h2>
-
-            <p>
-                A <span class="destaque">engenharia social</span> é uma
-                técnica utilizada por criminosos virtuais para manipular
-                pessoas e convencê-las a compartilhar informações
-                confidenciais, realizar transferências financeiras ou
-                acessar links maliciosos.
-            </p>
-
-            <p>
-                Esses golpes geralmente utilizam mensagens falsas,
-                promoções tentadoras, ameaças, urgência ou a falsa
-                identidade de empresas e pessoas conhecidas.
-            </p>
-
-            <p>
-                <span class="destaque">Quais são os riscos?</span>
-                Roubo de senhas, vazamento de dados pessoais, invasão
-                de contas, prejuízos financeiros e instalação de
-                programas maliciosos nos dispositivos.
-            </p>
+        <section class="secao" aria-labelledby="titulo-orientacoes">
+            <h2 id="titulo-orientacoes"><span aria-hidden="true">🛡️</span> 7 orientações para evitar golpes virtuais</h2>
+            <ol class="lista-orientacoes">
+                <li class="orientacao">
+                    <span class="numero" aria-hidden="true">1</span>
+                    <p><strong>Verifique os links:</strong> confira o endereço do site e desconfie de domínios desconhecidos ou escritos de forma estranha.</p>
+                </li>
+                <li class="orientacao">
+                    <span class="numero" aria-hidden="true">2</span>
+                    <p><strong>Proteja suas senhas:</strong> não compartilhe credenciais por mensagens, e-mails ou ligações inesperadas.</p>
+                </li>
+                <li class="orientacao">
+                    <span class="numero" aria-hidden="true">3</span>
+                    <p><strong>Desconfie de ofertas exageradas:</strong> preços e vantagens improváveis podem ser usados para atrair vítimas.</p>
+                </li>
+                <li class="orientacao">
+                    <span class="numero" aria-hidden="true">4</span>
+                    <p><strong>Ative a autenticação em dois fatores:</strong> use essa camada extra de proteção sempre que o serviço oferecer o recurso.</p>
+                </li>
+                <li class="orientacao">
+                    <span class="numero" aria-hidden="true">5</span>
+                    <p><strong>Mantenha os dispositivos atualizados:</strong> atualizações ajudam a corrigir falhas e melhorar a proteção.</p>
+                </li>
+                <li class="orientacao">
+                    <span class="numero" aria-hidden="true">6</span>
+                    <p><strong>Confirme quem está entrando em contato:</strong> procure os canais oficiais antes de fazer pagamentos ou fornecer dados.</p>
+                </li>
+                <li class="orientacao">
+                    <span class="numero" aria-hidden="true">7</span>
+                    <p><strong>Não aja sob pressão:</strong> pare e confirme a informação quando uma mensagem exigir uma decisão imediata.</p>
+                </li>
+            </ol>
         </section>
 
-        <section class="secao">
-            <h2>🛡️ 7 Orientações para evitar golpes virtuais</h2>
-
-            <div class="orientacao">
-                <span class="numero">1</span>
-                <p>
-                    <strong>Verifique os links antes de clicar:</strong>
-                    confira o endereço do site e desconfie de URLs
-                    desconhecidas ou com erros de escrita.
-                </p>
-            </div>
-
-            <div class="orientacao">
-                <span class="numero">2</span>
-                <p>
-                    <strong>Não compartilhe senhas:</strong>
-                    nunca informe suas credenciais por mensagens,
-                    e-mails ou ligações suspeitas.
-                </p>
-            </div>
-
-            <div class="orientacao">
-                <span class="numero">3</span>
-                <p>
-                    <strong>Desconfie de ofertas muito vantajosas:</strong>
-                    promoções com preços extremamente baixos podem
-                    ser utilizadas para atrair vítimas.
-                </p>
-            </div>
-
-            <div class="orientacao">
-                <span class="numero">4</span>
-                <p>
-                    <strong>Ative a autenticação em dois fatores:</strong>
-                    adicione uma camada extra de proteção às suas
-                    contas e serviços digitais.
-                </p>
-            </div>
-
-            <div class="orientacao">
-                <span class="numero">5</span>
-                <p>
-                    <strong>Mantenha seus dispositivos atualizados:</strong>
-                    atualizações corrigem falhas de segurança e
-                    ajudam a proteger seus equipamentos.
-                </p>
-            </div>
-
-            <div class="orientacao">
-                <span class="numero">6</span>
-                <p>
-                    <strong>Confirme a identidade de quem entra em contato:</strong>
-                    antes de realizar pagamentos ou compartilhar dados,
-                    procure os canais oficiais da empresa ou instituição.
-                </p>
-            </div>
-
-            <div class="orientacao">
-                <span class="numero">7</span>
-                <p>
-                    <strong>Não aja por impulso:</strong>
-                    mensagens que exigem decisões imediatas podem
-                    ser tentativas de manipulação. Pare, analise
-                    e confirme as informações.
-                </p>
-            </div>
-        </section>
-
-        <section class="secao encerramento">
-            <h2>🔐 Sua segurança começa com você!</h2>
-
+        <section class="secao encerramento" aria-labelledby="titulo-final">
+            <h2 id="titulo-final"><span aria-hidden="true">🔐</span> Sua segurança começa com informação</h2>
             <p>
-                A melhor defesa contra golpes virtuais é a informação.
-                Pense antes de clicar, desconfie de mensagens suspeitas
-                e proteja seus dados pessoais.
+                Pense antes de clicar, desconfie de solicitações inesperadas e
+                confirme informações diretamente com a instituição envolvida.
             </p>
-
-            <p class="destaque">
-                Na internet, todo cuidado é pouco!
-            </p>
+            <p class="destaque">Na internet, atenção faz diferença!</p>
         </section>
 
         <footer class="rodape">
-            Projeto educativo de conscientização sobre segurança digital.
-            <br>
-            © 2026 - Segurança Digital
+            <p>Projeto educativo de conscientização sobre segurança digital.</p>
+            <p>© 2026 — Segurança Digital</p>
         </footer>
-
     </main>
-
 </body>
 </html>
